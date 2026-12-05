@@ -1,0 +1,5 @@
+{"id": "S001", "name": "Ana Reyes", "section": "BSIT 4-A", "average": 88.0}
+{"id": "S002", "name": "Juan Cruz", "section": "BSIT 4-A", "average": 84.0}
+{"id": "S003", "name": "Lina Santos", "section": "BSIT 4-A", "average": 93.0}
+{"id": "S004", "name": "Mateo Lim", "section": "BSIT 4-B", "average": 79.0}
+{"id": "S005", "name": "Mia Garcia", "section": "BSIT 4-B", "average": 91.0}
