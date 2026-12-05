@@ -16,7 +16,7 @@ def load_students():
 
 
 def save_students(students):
-    # Write to a temporary file before replacing the current records.
+
     temporary_file = DATA_FILE.with_suffix(".tmp")
     with open(temporary_file, "w", encoding="utf-8") as destination:
         for student in students:
