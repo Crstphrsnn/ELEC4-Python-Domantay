@@ -6,3 +6,4 @@
 {"id": "23LN5065", "name": "CRISTOPHERSON TABILIN DOMANTAY", "section": "BSIT C", "average": 88.0}
 {"id": "23LN1111", "name": "TOPE POGI", "section": "BSIT A", "average": 80.0}
 {"id": "23LN2222", "name": "CRIS TOPE", "section": "BSIT B", "average": 95.0}
+{"id": "5065", "name": "Cris Domantay", "section": "BSIT C", "average": 87.0}
