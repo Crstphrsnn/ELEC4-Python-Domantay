@@ -31,8 +31,8 @@ class Teacher(Person):
 
 def main():
     people = [
-        Student("Ana Reyes", 21, "Information Technology"),
-        Teacher("Ramon Cruz", 35, "Python Programming"),
+        Student("Cristopherson Domantay", 21, "Information Technology"),
+        Teacher("Tope Pogi", 30, "Python Programming"),
     ]
     for person in people:
         print(person.introduce())
