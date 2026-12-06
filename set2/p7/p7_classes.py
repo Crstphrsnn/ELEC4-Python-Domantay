@@ -46,7 +46,7 @@ class Section:
 
 def main():
     subject = Subject("ELEC 4", "Python Programming")
-    section = Section("Sample Section", subject)
+    section = Section("BSIT C", subject)
     tope = Student("5065", "Tope Pogi", 88)
     section.add_student(tope)
     section.add_student(Student("5066", "Cristopherson Domantay", 82))
