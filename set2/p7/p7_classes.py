@@ -47,15 +47,15 @@ class Section:
 def main():
     subject = Subject("ELEC 4", "Python Programming")
     section = Section("Sample Section", subject)
-    ana = Student("S001", "Ana Reyes", 88)
-    section.add_student(ana)
-    section.add_student(Student("S002", "Juan Cruz", 82))
-    section.add_student(Student("S003", "Lina Santos", 91))
+    tope = Student("5065", "Tope Pogi", 88)
+    section.add_student(tope)
+    section.add_student(Student("5066", "Cristopherson Domantay", 82))
+    section.add_student(Student("5067", "Cris Tope", 91))
 
-    print(f"Ana's original grade: {ana.get_grade()}")
-    ana.update("Ana Reyes", 94)
+    print(f"Tope's original grade: {tope.get_grade()}")
+    tope.update("Tope Pogi", 94)
     try:
-        ana.set_grade(105)
+        tope.set_grade(101)
     except ValueError as error:
         print(f"Rejected update: {error}")
     section.display()
